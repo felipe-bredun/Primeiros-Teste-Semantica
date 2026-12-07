@@ -1,0 +1,96 @@
+body {    
+    background-color: #ccc;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho {
+    background-image: url("imagens/bg-3.jpg");
+    background-size: cover; /* faz a imagem de fundo cobrir toda a área do elemento mantendo a proporção original dela, sem distorcer. */
+    background-position: center; /* Centraliza a imagem tanto na horizontal quanto na vertical. Isso faz com que, se o cover precisar cortar alguma parte da foto, o corte aconteça por igual nas bordas, mantendo o centro da imagem sempre visível. */
+    background-repeat: no-repeat;
+    height: 600px;
+}
+
+.cabecalho h1 {
+    color: #fff;
+    font-size: 60px;
+    text-align: center;
+    padding-top: 150px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.cabecalho ul {
+    text-align: right;
+    padding-top: 20px;
+}
+
+.cabecalho ul li {
+    color: #fff;
+    display: inline-block;
+    margin-right: 20px;
+    background-color: #636161b3;
+    padding: 13px 10px;
+    border: 1px solid #fff;
+
+}
+
+.cabecalho ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+.cabecalho nav {
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: fit-content; /* centraliza a caixa horizontalmente na tela. O 0 zera a margem de cima e de baixo, e o auto divide o espaço restante igualmente entre a esquerda e a direita (só funciona porque a largura foi limitada com fit-content). */
+    margin: 0 auto;
+    padding: 15px 20px;
+    text-align: center;
+    border-bottom: 1px solid #fff;
+}
+
+main {
+    padding: 7px;
+}
+
+.conteudo-destaque {
+    background-color: #fff;
+    margin: 20px auto; /* controla o espaçamento externo e a centralização. O 20px cria uma distância de 20 pixels tanto em cima quanto embaixo (afastando esse bloco do cabeçalho e de outros elementos), enquanto o auto centraliza a caixa horizontalmente na tela. */
+    padding: 20px;
+    max-width: 800px; /* limita a largura máxima da caixa a 800 pixels. Em telas grandes (como monitores de computador), a caixa para de crescer ao atingir 800px e fica centralizada; já em telas menores (como celulares), ela encolhe automaticamente para caber na tela sem criar barra de rolagem horizontal. */
+}
+
+.header_conteudo {
+    background-color: #f2f2f2;
+    color: black;
+    font-size: 24px;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.paragrafo-conteudo {
+    color: #000;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.saiba-mais {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #dedada;
+    color: blue;
+    text-decoration: none;
+    border-radius: 5px; /* arredonda os quatro cantos do botão com um raio de 5px, suavizando as pontas quadradas. */
+
+}
+
+footer {
+    background-color: #4e4949;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 10px;
+}
