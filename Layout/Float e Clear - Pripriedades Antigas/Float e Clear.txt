@@ -1,0 +1,11 @@
+Propriedade: Float
+right;
+left;
+none;
+
+Propriedade: Clear
+right;
+left;
+both;
+
+No CSS, float empurra um elemento para a esquerda ou direita fazendo o conteúdo ao redor contorná-lo, enquanto clear impede que um elemento fique ao lado de elementos flutuantes, jogando-o para baixo deles. Float e clear servem para posicionar e organizar elementos na tela. No entanto, hoje em dia elas são usadas principalmente para fazer textos contornarem imagens, e não mais para montar a estrutura inteira de uma página.

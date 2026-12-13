@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fit Content</title>
+    <style>
+        .container {
+            border: 2px solid black;
+            padding: 16px;
+            width: 300px;
+            margin-bottom: 16px;
+        }
+
+        .item {
+            background-color: blueviolet;
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+
+        .fit-content .item {
+            width: fit-content;
+        }
+
+        .min-content .item {
+            width: min-content;
+        }
+
+        .max-content .item {
+            width: max-content;
+        }
+    </style>
+</head>
+<body>
+    <div class="container fit-content">
+        <div class="item">fit-content</div>
+        <div class="item">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, dignissimos.</div>
+        <div class="item">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem placeat est odio animi sequi iste perferendis, officiis, nostrum deleniti velit laborum veniam cumque voluptatem illum.</div>
+        <div class="item">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui consectetur quam, libero nemo perferendis pariatur excepturi doloremque amet nulla. Saepe ut assumenda tenetur ipsum eaque repudiandae! Officiis illum eaque aut at, eum voluptatum harum ut? Dolorum ad, quod voluptatibus labore facilis blanditiis tempore quasi repudiandae accusamus quos, consectetur sint. Deserunt cum nemo quaerat veniam asperiores sunt, modi saepe doloribus eius tempora quisquam omnis, ab nesciunt impedit voluptate earum quis repudiandae libero debitis est expedita at!</div>
+    </div>
+
+    <div class="container min-content">
+        <div class="item">min-content</div>
+        <div class="item">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, dignissimos.</div>
+        <div class="item">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem placeat est odio animi sequi iste perferendis, officiis, nostrum deleniti velit laborum veniam cumque voluptatem illum.</div>
+        <div class="item">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui consectetur quam, libero nemo perferendis pariatur excepturi doloremque amet nulla. Saepe ut assumenda tenetur ipsum eaque repudiandae! Officiis illum eaque aut at, eum voluptatum harum ut? Dolorum ad, quod voluptatibus labore facilis blanditiis tempore quasi repudiandae accusamus quos, consectetur sint. Deserunt cum nemo quaerat veniam asperiores sunt, modi saepe doloribus eius tempora quisquam omnis, ab nesciunt impedit voluptate earum quis repudiandae libero debitis est expedita at!</div>
+    </div>
+
+    <div class="container max-content">
+        <div class="item">max-content</div>
+        <div class="item">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, dignissimos.</div>
+        <div class="item">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem placeat est odio animi sequi iste perferendis, officiis, nostrum deleniti velit laborum veniam cumque voluptatem illum.</div>
+        <div class="item">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui consectetur quam, libero nemo perferendis pariatur excepturi doloremque amet nulla. Saepe ut assumenda tenetur ipsum eaque repudiandae! Officiis illum eaque aut at, eum voluptatum harum ut? Dolorum ad, quod voluptatibus labore facilis blanditiis tempore quasi repudiandae accusamus quos, consectetur sint. Deserunt cum nemo quaerat veniam asperiores sunt, modi saepe doloribus eius tempora quisquam omnis, ab nesciunt impedit voluptate earum quis repudiandae libero debitis est expedita at!</div>
+    </div>
+</body>
+</html>
