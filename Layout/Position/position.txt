@@ -1,0 +1,17 @@
+Os valores da propriedade position
+
+• static;: É o comportamento padrão. O elemento segue a ordem normal do HTML.
+• relative;: Desloca o elemento a partir de onde ele deveria estar originalmente, mantendo seu espaço reservado na página.
+• absolute;: Tira o elemento do fluxo normal e o posiciona livremente usando como referência o elemento pai mais próximo que tenha position configurado (diferente de static).
+• fixed;: Prende o elemento diretamente na janela do navegador (tela), fazendo com que ele não saia do lugar mesmo ao rolar a página.
+• sticky;: Funciona como um elemento comum até a rolagem atingir um ponto específico, momento em que ele "gruda" na tela.
+
+As coordenadas de ajuste
+
+As propriedades top:, bottom:, left: e right: aparecem logo abaixo porque só passam a funcionar quando você tira o elemento do modo static (usando relative, absolute, fixed ou sticky). Elas servem para empurrar ou alinhar o elemento nas direções desejadas:
+• top: distância a partir do topo.
+• bottom: distância a partir da base.
+• left: distância a partir da esquerda.
+• right: distância a partir da direita.
+Quer que eu te mostre um exemplo curto em HTML e CSS aplicando esses valores para você testar no seu código? Se sim, me diga qual dos valores da imagem (relative, absolute, fixed ou sticky) você quer ver na prática primeiro.
+
